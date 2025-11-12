@@ -1,5 +1,7 @@
 streamlit>=1.36
 pandas
 numpy
+fuzzywuzzy
+python-Levenshtein
 scikit-learn==1.4.2
 joblib==1.5.2
